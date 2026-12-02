@@ -1,13 +1,13 @@
 {
   "chainId": 50,
   "chainKey": "xdc",
-  "generatedAt": "2026-12-02T01:22:13.121Z",
+  "generatedAt": "2026-12-02T17:11:09.957Z",
   "silos": [
     {
       "chainId": 50,
       "chainKey": "xdc",
-      "siloAddress": "0x9ebc79a0d5c6a2cb8c294da02f6675cd3f42d677",
-      "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
+      "siloAddress": "0xf107e8d834eee5716c14b79901912c88baab9805",
+      "siloConfigAddress": "0x3eba91d894d3f20c1284effa8b6fbf4ec50dc8ba",
       "siloId": null,
       "siloIndex": null,
       "tokenAddress": null,
