@@ -1,20 +1,38 @@
 {
   "chainId": 50,
   "chainKey": "xdc",
-  "generatedAt": "2026-12-08T17:09:01.437Z",
+  "generatedAt": "2026-12-09T00:23:32.441Z",
   "silos": [
     {
       "chainId": 50,
       "chainKey": "xdc",
-      "siloAddress": "0xdbb74aff8d8713f5b8d8edce5a9896f5ebc8dafb",
-      "siloConfigAddress": "0xe239b303c6500a729d7542f7339a5dac1f64b9ef",
+      "siloAddress": "0xd1ed56ed95c02634d9e2385a04cd5b97078dd932",
+      "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
       "siloId": null,
       "siloIndex": null,
-      "tokenAddress": null,
+      "tokenAddress": "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
       "tokenSymbol": null,
       "quoteTokenSymbol": null,
       "tokenDecimals": null,
-      "siloConfig": null,
+      "siloConfig": {
+        "daoFee": "100000000000000000",
+        "deployerFee": "0",
+        "silo": "0xd1ed56ed95c02634d9e2385a04cd5b97078dd932",
+        "token": "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
+        "protectedShareToken": "0x680b6f0f3a191dffce5dfdf381e00f1499f19bdb",
+        "collateralShareToken": "0xd1ed56ed95c02634d9e2385a04cd5b97078dd932",
+        "debtShareToken": "0x7a494f00d443ce4b80efa9134a19da15643912d0",
+        "solvencyOracle": "0x62be7e58441b28b45b5d83601c0b1d8578430c70",
+        "maxLtvOracle": "0x62be7e58441b28b45b5d83601c0b1d8578430c70",
+        "interestRateModel": "0x1c350b73fecae6a61bfb299116a41f0f1ab9bd77",
+        "maxLtv": "0",
+        "lt": "0",
+        "liquidationTargetLtv": "0",
+        "liquidationFee": "0",
+        "flashloanFee": "0",
+        "hookReceiver": "0x9990c60cd7b613123f6b7f8854de57c359706abb",
+        "callBeforeQuote": false
+      },
       "otherSilo": null,
       "marketVersion": "v3"
     }
