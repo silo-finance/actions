@@ -1,7 +1,7 @@
 {
   "chainId": 1776,
   "chainKey": "injective",
-  "generatedAt": "2026-12-10T00:26:16.372Z",
+  "generatedAt": "2026-12-10T01:16:18.793Z",
   "silos": [
     {
       "chainId": 1776,
@@ -11,8 +11,8 @@
       "siloId": 3003,
       "siloIndex": 1,
       "tokenAddress": "0x0000000088827d2d103ee2d9a6b781773ae03ffb",
-      "tokenSymbol": null,
-      "quoteTokenSymbol": null,
+      "tokenSymbol": "WINJ",
+      "quoteTokenSymbol": "WINJ",
       "tokenDecimals": 18,
       "siloConfig": {
         "daoFee": "100000000000000000",
@@ -38,9 +38,9 @@
         "siloConfigAddress": "0xcd73f3f6dc33b46502cb9c53a67bdded0bbaefc4",
         "siloId": 3003,
         "tokenAddress": "0x2d6e0e0c209d79b43f5d3d62e93d6a9f1e9317bd",
-        "tokenSymbol": null,
-        "quoteTokenSymbol": null,
-        "tokenDecimals": null,
+        "tokenSymbol": "yINJ",
+        "quoteTokenSymbol": "WINJ",
+        "tokenDecimals": 18,
         "siloConfig": {
           "daoFee": "100000000000000000",
           "deployerFee": "0",
@@ -71,9 +71,9 @@
       "siloId": 3003,
       "siloIndex": 0,
       "tokenAddress": "0x2d6e0e0c209d79b43f5d3d62e93d6a9f1e9317bd",
-      "tokenSymbol": null,
-      "quoteTokenSymbol": null,
-      "tokenDecimals": null,
+      "tokenSymbol": "yINJ",
+      "quoteTokenSymbol": "WINJ",
+      "tokenDecimals": 18,
       "siloConfig": {
         "daoFee": "100000000000000000",
         "deployerFee": "0",
@@ -98,8 +98,8 @@
         "siloConfigAddress": "0xcd73f3f6dc33b46502cb9c53a67bdded0bbaefc4",
         "siloId": 3003,
         "tokenAddress": "0x0000000088827d2d103ee2d9a6b781773ae03ffb",
-        "tokenSymbol": null,
-        "quoteTokenSymbol": null,
+        "tokenSymbol": "WINJ",
+        "quoteTokenSymbol": "WINJ",
         "tokenDecimals": 18,
         "siloConfig": {
           "daoFee": "100000000000000000",
