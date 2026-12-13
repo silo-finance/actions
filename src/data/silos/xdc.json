@@ -1,30 +1,21 @@
 {
   "chainId": 50,
   "chainKey": "xdc",
-  "generatedAt": "2026-12-13T21:09:21.089Z",
+  "generatedAt": "2026-12-13T23:09:38.789Z",
   "silos": [
     {
       "chainId": 50,
       "chainKey": "xdc",
-      "siloAddress": "0x02b43d9658078d2317b22da7bb62d7bcd460ded9",
-      "siloConfigAddress": "0xe239b303c6500a729d7542f7339a5dac1f64b9ef",
+      "siloAddress": "0xd1ed56ed95c02634d9e2385a04cd5b97078dd932",
+      "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
       "siloId": null,
-      "siloIndex": 1,
+      "siloIndex": null,
       "tokenAddress": null,
       "tokenSymbol": null,
       "quoteTokenSymbol": null,
       "tokenDecimals": null,
       "siloConfig": null,
-      "otherSilo": {
-        "siloAddress": "0xdbb74aff8d8713f5b8d8edce5a9896f5ebc8dafb",
-        "siloConfigAddress": "0xe239b303c6500a729d7542f7339a5dac1f64b9ef",
-        "siloId": null,
-        "tokenAddress": null,
-        "tokenSymbol": null,
-        "quoteTokenSymbol": null,
-        "tokenDecimals": null,
-        "siloConfig": null
-      },
+      "otherSilo": null,
       "marketVersion": "v3"
     }
   ]
