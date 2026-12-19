@@ -1,7 +1,7 @@
 {
   "chainId": 50,
   "chainKey": "xdc",
-  "generatedAt": "2026-12-19T21:07:01.952Z",
+  "generatedAt": "2026-12-19T22:07:43.827Z",
   "silos": [
     {
       "chainId": 50,
@@ -84,22 +84,13 @@
       "siloAddress": "0x9ebc79a0d5c6a2cb8c294da02f6675cd3f42d677",
       "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
       "siloId": null,
-      "siloIndex": 0,
+      "siloIndex": null,
       "tokenAddress": null,
       "tokenSymbol": null,
       "quoteTokenSymbol": null,
       "tokenDecimals": null,
       "siloConfig": null,
-      "otherSilo": {
-        "siloAddress": "0xd1ed56ed95c02634d9e2385a04cd5b97078dd932",
-        "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
-        "siloId": null,
-        "tokenAddress": null,
-        "tokenSymbol": null,
-        "quoteTokenSymbol": null,
-        "tokenDecimals": null,
-        "siloConfig": null
-      },
+      "otherSilo": null,
       "marketVersion": "v3"
     },
     {
@@ -123,22 +114,13 @@
       "siloAddress": "0xd1ed56ed95c02634d9e2385a04cd5b97078dd932",
       "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
       "siloId": null,
-      "siloIndex": 1,
+      "siloIndex": null,
       "tokenAddress": null,
       "tokenSymbol": null,
       "quoteTokenSymbol": null,
       "tokenDecimals": null,
       "siloConfig": null,
-      "otherSilo": {
-        "siloAddress": "0x9ebc79a0d5c6a2cb8c294da02f6675cd3f42d677",
-        "siloConfigAddress": "0x0d419dc8128d5738a62753deb8ea3508aed95253",
-        "siloId": null,
-        "tokenAddress": null,
-        "tokenSymbol": null,
-        "quoteTokenSymbol": null,
-        "tokenDecimals": null,
-        "siloConfig": null
-      },
+      "otherSilo": null,
       "marketVersion": "v3"
     },
     {
@@ -178,11 +160,29 @@
       "siloConfigAddress": "0xc23259f0dc7c9704ea978322df1cf80932098594",
       "siloId": null,
       "siloIndex": null,
-      "tokenAddress": null,
+      "tokenAddress": "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
       "tokenSymbol": null,
       "quoteTokenSymbol": null,
       "tokenDecimals": null,
-      "siloConfig": null,
+      "siloConfig": {
+        "daoFee": "100000000000000000",
+        "deployerFee": "0",
+        "silo": "0xf3d1fcb16374fa8f4a5135706c7a5ef4483c1e95",
+        "token": "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
+        "protectedShareToken": "0x39995b41a06302880ca4a84b9181b7c94564730b",
+        "collateralShareToken": "0xf3d1fcb16374fa8f4a5135706c7a5ef4483c1e95",
+        "debtShareToken": "0xc21886ac535be4b5ce57dfd051d820cd4cdf3717",
+        "solvencyOracle": "0x6f4b2bb0ccf1247d84f9938f0a8bcb5e0b5730cc",
+        "maxLtvOracle": "0x6f4b2bb0ccf1247d84f9938f0a8bcb5e0b5730cc",
+        "interestRateModel": "0xec09867783803d9cfed581ec68f8834e5d202eba",
+        "maxLtv": "0",
+        "lt": "0",
+        "liquidationTargetLtv": "0",
+        "liquidationFee": "0",
+        "flashloanFee": "0",
+        "hookReceiver": "0xbc4e25e9e408015a5cdfa9e5d1f6c69e89eeb8f3",
+        "callBeforeQuote": false
+      },
       "otherSilo": null,
       "marketVersion": "v3"
     }
